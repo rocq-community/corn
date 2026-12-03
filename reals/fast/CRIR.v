@@ -256,7 +256,7 @@ Proof.
  unfold pring.
  intro p. simpl.
  cut (IRasCR [1] == 1)%CR;[|apply IR_One_as_CR].
- generalize ([1]:IR).
+ generalize ([1]:>IR).
  generalize (1%CR).
  induction p;intros a b Hab.
  - simpl.
