@@ -444,7 +444,7 @@ Proof.
    with (([1][/](nring (S n))[//]Hn)[*](nring (S i))).
   set (eta':=RHcompose _ _ _ _C_ eta).
   change (_C_ (eta (([1][/]nring (S n)[//]Hn)[*]nring (S i))))
-    with ((eta' (([1][/]nring (S n)[//]Hn)[*]nring (S i))):cpoly_cring R).
+    with ((eta' (([1][/]nring (S n)[//]Hn)[*]nring (S i))):>cpoly_cring R).
   rewrite -> rh_pres_mult.
   rewrite -> rh_pres_nring.
   rewrite <- mult_assoc_unfolded.

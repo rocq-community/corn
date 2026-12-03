@@ -388,7 +388,7 @@ Proof.
    rewrite <-preserves_nat_pow.
    rewrite AQsqrt_mid_spec.
    now apply ARtoCR_inject.
-  change (0%CR) with (0%mc : CR).
+  change (0%CR) with (0%mc :> CR).
   rewrite <-(rings.preserves_0 (f:=cast AR CR)).
   apply (order_preserving _).
   now apply AQsqrt_mid_nonneg.
